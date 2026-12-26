@@ -3,12 +3,19 @@
 
 One fixed line, written verbatim to /output/entry.txt on every run.
 Deterministic, zero-dependency: no randomness, no clock, no network.
+
+The joke: a thank-you note that stays impeccably polite on the surface
+while the sting lands in the second clause — the next person inherits
+both the coffee-making and the character development.
 """
 
 import os
 import sys
 
-LINE = 'Thanks for leaving two drops: a thoughtful reminder that the next person gets to make coffee AND inherit your character development.'
+LINE = (
+    "Thanks for leaving two drops: a thoughtful reminder that the next "
+    "person gets to make coffee AND inherit your character development."
+)
 
 
 def main() -> int:
